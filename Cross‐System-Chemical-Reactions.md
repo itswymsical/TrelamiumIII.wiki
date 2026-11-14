@@ -39,8 +39,8 @@ Find the two things that meet.
 | One node of a field | A tile or liquid it touched | `FieldLayer.OnTileContact`, `OnLiquidContact` | Every machine | Nodes slow down in water |
 | A field | An NPC or player | `GasField.OnNPCContact`, `OnPlayerContact` | Every machine | `ChemicalGasField` exposes it to chemistry |
 | Liquid | A different liquid | `ModLiquid.PreLiquidMerge`, or `LiquidMixingGlobalLiquid` if the rule needs both sides | Server | Oil explodes on lava |
-| Liquid | A dropped item | `ConditionalLiquid.AddItemReaction` | Server | Cobweb in crude makes pitch |
-| Liquid | A player or NPC | `ConditionalLiquid.OnPlayerContact`, `OnNPCContact` | Every machine | Acid afflicts what wades in it |
+| Liquid | A dropped item | `InternalLiquid.AddItemReaction` | Server | Cobweb in crude makes pitch |
+| Liquid | A player or NPC | `InternalLiquid.OnPlayerContact`, `OnNPCContact` | Every machine | Acid afflicts what wades in it |
 | Chemistry | The ground | `IChemicalSource.OnChemicalReaction`, `ChemicalEvents.OnReaction`, `ChemicalModifier.OnHit` | The dealer's machine | Recipe 5 |
 | Anything | Chemistry on an NPC | `ChemicalPayload.Hit`, `ChemicalPayload.Contact` | The dealer's machine | A blast counts as a thermal hit |
 
