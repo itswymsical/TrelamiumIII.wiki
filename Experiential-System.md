@@ -1,5 +1,3 @@
-# Experiential System
-
 > **Namespace:** `TrelamiumIII.Core.ExperientialSystem` · **Source:** `ExperientialSystem/` (Acts, Combat, Skills, plus the root files)
 
 The Experiential System is the mod's character-progression layer. Instead of a classic level, the player fills a **meter** by doing things in the world, and spends from that same meter to buy permanent **skills**. It replaces any notion of "character level" with three ideas:
