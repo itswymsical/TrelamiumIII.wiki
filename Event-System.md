@@ -1,5 +1,3 @@
-# Event System
-
 > **Namespace:** `TrelamiumIII.Core.Events` · **Source:** `EventSystem.cs`, `EventHandlers.cs`, `GameEvent.cs`, `EventLog.cs`
 
 The Event System is the mod's internal message bus. Vanilla Terraria has dozens of separate hooks (tile kills, NPC hits, item pickups, fishing, and so on). The Event System collects the ones the mod cares about, converts each into a single uniform `GameEvent`, and hands that to every system that wants to react.
