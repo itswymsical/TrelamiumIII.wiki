@@ -12,4 +12,6 @@
 * [VFX Lab API](VFX-Lab-API)
 * [Cross-System Chemical Reactions](Cross‐System-Chemical-Reactions)
 * [Simple Explanation of Chemical Residues and it's respective systems](Residues-and-Canvas-RenderTargets)
-* [Cutscene-System (Architecture)](Cutscene-System-%7C-Architecture)
+* [Event System](Event-System)
+* [Experiential System](Experiential-System)
+* [Cutscene-System (Architecture)](Cutscene-Architecture)
