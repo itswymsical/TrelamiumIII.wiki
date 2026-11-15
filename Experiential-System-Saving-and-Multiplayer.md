@@ -1,5 +1,3 @@
-# Experiential System: Saving and Multiplayer
-
 Back to [Experiential System](Experiential-System).
 
 ## Principle
