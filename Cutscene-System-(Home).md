@@ -40,9 +40,9 @@ Welcome to the documentation for the **TrelamiumIII Cutscene System**, a self-co
 - [Cutscene Base Class](Cutscene-Base-Class)
 - [Cutscene System](Cutscene-System)
 - [Camera System](Camera-System)
-- [Zoom Handler](Zoom-Handler)
-- [Letterbox](Letterbox)
-- [Player Control](Player-Control)
+- [Zoom Handler](Cutscene-Zoom-Handler)
+- [Letterbox](Cutscene-Letterbox)
+- [Player Control](Cutscene-Player-Control)
 - [External Dependencies](Cutscene-System-%7C-External-Dependencies)
 
 **Case study**
@@ -50,5 +50,5 @@ Welcome to the documentation for the **TrelamiumIII Cutscene System**, a self-co
 - [Gore & Ink VFX](Cutscene-System-%7C-Gore-and-Ink-VFX)
 
 **Support**
-- [Known Issues & Gotchas](Known-Issues)
+- [Known Issues & Gotchas](Cutscene-Known-Issues)
 - [File Map](Cutscene-File-Map)
