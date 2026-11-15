@@ -3,9 +3,10 @@
 
 ## Confused where to Start?
 * [Dialogue System Guide](Dialogue-System)
-* [Cutscene System Guide](Cutscene-System-(Home))
-* [Trelamium Font System](Trelamium-Fonts)
-* [World NPC API](World-NPC-API)
+* [Event System Raisers](Event-System-Raisers)
+* [Cutscene System (Getting Started)](Cutscene-Getting-Started)
+* [Custom Font System](Fonts)
+* [World NPCs](World-NPC-API)
 
 ## More In-Depth Articles
 
@@ -14,4 +15,4 @@
 * [Simple Explanation of Chemical Residues and it's respective systems](Residues-and-Canvas-RenderTargets)
 * [Event System](Event-System)
 * [Experiential System](Experiential-System)
-* [Cutscene-System (Architecture)](Cutscene-Architecture)
+* [Cutscene System Home Page](Cutscene-System-(Home))
