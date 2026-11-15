@@ -7,7 +7,7 @@
 * [Cutscene System (Getting Started)](Cutscene-Getting-Started)
 * [Custom Font System](Fonts)
 * [World NPCs](World-NPC-API)
-
+* [Custom DynamicSpriteFonts](Fonts)
 ## More In-Depth Articles
 
 * [VFX Lab API](VFX-Lab-API)
