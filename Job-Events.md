@@ -1,6 +1,8 @@
 > **Scope:** how game events reach jobs and tasks: the dispatch path, ordering guarantees, the three channels of progress, and the points where the jobs layer calls into the event system.
 > See how [`GameEvent`s](Event-System-GameEvent-Reference) are raised here. Experience-side reactions to progress are on [Job Experience](Job-Experience).
-> **Sources:** `JobPlayer.cs`, `Job.cs`, `Job.Task.cs`, `Jobs.Silvian.cs`[`Event System`](Event-System)
+> **Sources:** `JobPlayer.cs`, `Job.cs`, `Job.Task.cs`, `Jobs.Silvian.cs`
+
+Also See: [Event System](Event-System)
 
 ## The event contract used by jobs
 
