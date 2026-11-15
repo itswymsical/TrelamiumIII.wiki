@@ -21,9 +21,9 @@ It showcases nearly every part of the framework: letterbox, music pinning, camer
 |---|---|
 | `EyeOfCthulhuWake.cs` | `GlobalNPC` trigger + `EyeOfCthulhuWakeSystem` staging |
 | `EyeOfCthulhuWakeCutscene.cs` | The `Cutscene` subclass |
-| `EyeGoreParticle.cs` | Gore piece particle ([details](Gore-and-Ink-VFX#eyegoreparticle)) |
-| `InkSparkParticle.cs` | Spark particle ([details](Gore-and-Ink-VFX#inksparkparticle)) |
-| `GoreSilhouetteRenderer.cs` | Shader-fused silhouette ([details](Gore-and-Ink-VFX#silhouette-renderer)) |
+| `EyeGoreParticle.cs` | Gore piece particle ([details](Cutscene-System-%7C-#eyegoreparticle)) |
+| `InkSparkParticle.cs` | Spark particle ([details](Cutscene-System-%7C-#inksparkparticle)) |
+| `GoreSilhouetteRenderer.cs` | Shader-fused silhouette ([details](Cutscene-System-%7C-Gore-and-Ink-VFX#silhouette-renderer)) |
 
 ## End-to-end flow
 
