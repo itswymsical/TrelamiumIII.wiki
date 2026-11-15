@@ -1,6 +1,6 @@
 # Cutscene System Wiki
 
-Welcome to the documentation for the **TrelamiumIII Cutscene System**, a self-contained cinematic framework for [tModLoader](https://github.com/tModLoader/tModLoader) (Terraria) mods. It provides a base class for authoring timed cutscenes, plus the camera, letterbox, zoom, fade, skip and input-lock tooling those cutscenes need. A full worked example, the **Eye of Cthulhu Wake**, is included.
+Trelamium's Cutscene System is a self-contained framework which provides a base class for authoring timed cutscenes, plus the camera, letterbox, zoom, fade, skip and input-lock tooling those cutscenes need. A full worked example, the **Eye of Cthulhu Wake**, is included.
 
 > **Namespaces**
 > `TrelamiumIII.Core.Graphics.Cinematics` (core, letterbox, input)
