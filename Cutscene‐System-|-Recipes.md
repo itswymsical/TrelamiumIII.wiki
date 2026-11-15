@@ -21,7 +21,7 @@ Copy-paste snippets. All assume you're inside a `Cutscene` subclass unless noted
 
 ## Staged timeline
 
-The pattern used by the [Eye example](Example-Eye-of-Cthulhu-Wake): constants mark when each stage **ends**, and a `Ramp` helper converts time to 0-1 progress.
+The pattern used by the [Eye of Cthulhu example](Cutscene-System-%7C-Example-Cutscene): constants mark when each stage **ends**, and a `Ramp` helper converts time to 0-1 progress.
 
 ```csharp
 private const float HOLD_END  = 1.5f;
