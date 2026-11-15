@@ -4,7 +4,6 @@
 ## Confused where to Start?
 * [Dialogue System Guide](Dialogue-System)
 * [Cutscene System Guide](Cutscene-System-(Home))
-* [Simple Explanation of Chemical Residues and it's respective systems](Residues-and-Canvas-RenderTargets)
 * [Trelamium Font System](Trelamium-Fonts)
 * [World NPC API](World-NPC-API)
 
