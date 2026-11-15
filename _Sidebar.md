@@ -1,7 +1,7 @@
 ## Home Page
 - [Home](https://github.com/itswymsical/TrelamiumIII/wiki)
 - [Custom DynamicSpriteFonts](Fonts)
-
+- [World NPCs](World-NPC-API)
 ## Cutscenes
 
 **Guides**
