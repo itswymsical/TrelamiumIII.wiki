@@ -9,7 +9,7 @@
 * [World NPCs](World-NPC-API)
 * [Custom DynamicSpriteFonts](Fonts)
 ## More In-Depth Articles
-
+* [Music Director API](Music-Director)
 * [VFX Lab API](VFX-Lab-API)
 * [Cross-System Chemical Reactions](Cross‐System-Chemical-Reactions)
 * [Simple Explanation of Chemical Residues and it's respective systems](Residues-and-Canvas-RenderTargets)
