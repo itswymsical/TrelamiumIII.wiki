@@ -32,9 +32,9 @@ Welcome to the documentation for the **TrelamiumIII Cutscene System**, a self-co
 ## Page index
 
 **Guides**
-- [Getting Started](Getting-Started)
+- [Getting Started](Cutscene-System-%7C-Getting-Started)
 - [Architecture](Cutscene-System-%7C-Architecture)
-- [Recipes](Recipes)
+- [Recipes](Cutscene-System-%7C-Recipes)
 
 **Reference**
 - [Cutscene Base Class](Cutscene-Base-Class)
@@ -46,8 +46,8 @@ Welcome to the documentation for the **TrelamiumIII Cutscene System**, a self-co
 - [External Dependencies](Cutscene-System-%7C-External-Dependencies)
 
 **Case study**
-- [Eye of Cthulhu Wake (example cutscene)](Example-Eye-of-Cthulhu-Wake)
-- [Gore & Ink VFX](Gore-and-Ink-VFX)
+- [Eye of Cthulhu Wake (example cutscene)](Cutscene-System-%7C-Example-Cutscene)
+- [Gore & Ink VFX](Cutscene-System-%7C-Gore-and-Ink-VFX)
 
 **Support**
 - [Known Issues & Gotchas](Known-Issues)
