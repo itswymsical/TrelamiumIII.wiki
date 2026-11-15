@@ -43,7 +43,7 @@ Welcome to the documentation for the **TrelamiumIII Cutscene System**, a self-co
 - [Zoom Handler](Zoom-Handler)
 - [Letterbox](Letterbox)
 - [Player Control](Player-Control)
-- [External Dependencies](External-Dependencies)
+- [External Dependencies](Cutscene-System-%7C-External-Dependencies)
 
 **Case study**
 - [Eye of Cthulhu Wake (example cutscene)](Example-Eye-of-Cthulhu-Wake)
