@@ -47,7 +47,7 @@ The system hooks two vanilla methods with MonoMod detours (`On_Main`):
 | `On_Main.DoDraw` | After vanilla's `DoDraw` finishes | `CurrentCutscene.Update(gameTime)`, then clears `CurrentCutscene` if `!IsPlaying` |
 | `On_Main.DrawInterface` | After vanilla UI is drawn | Opens a `SpriteBatch` (UI scale matrix) and calls `CurrentCutscene.Draw(spriteBatch)` |
 
-Because `Update` rides on `DoDraw`, a cutscene is updated **once per rendered frame**, not once per game tick. `ElapsedSeconds` accumulates `gameTime.ElapsedGameTime`, so cutscene time is wall-clock-like. Camera/zoom/letterbox code driven from `ModSystem.PostUpdateEverything` runs per tick. See [Known Issues](Known-Issues) for consequences.
+Because `Update` rides on `DoDraw`, a cutscene is updated **once per rendered frame**, not once per game tick. `ElapsedSeconds` accumulates `gameTime.ElapsedGameTime`, so cutscene time is wall-clock-like. Camera/zoom/letterbox code driven from `ModSystem.PostUpdateEverything` runs per tick. See [Known Issues](Cutscene-Known-Issues) for consequences.
 
 ```mermaid
 sequenceDiagram
@@ -104,7 +104,7 @@ Several pieces of state are deliberately static so any code can query them:
 | Static | Owner | Purpose |
 |---|---|---|
 | `CutsceneSystem.CurrentCutscene` | `CutsceneSystem` | The active cutscene or `null` |
-| `Cutscene.DisableInputs` | `Cutscene` | Read by [`CutsceneInputPlayer`](Player-Control) |
+| `Cutscene.DisableInputs` | `Cutscene` | Read by [`CutsceneInputPlayer`](Cutscene-Player-Control) |
 | `Cutscene.NoFallDamage` | `Cutscene` | Flag for your fall-damage code to honour |
 | `Cutscene.IsPlayerVisible` | `Cutscene` | Flag for your player-draw code to honour |
 | `Letterbox.*` | `Letterbox` | Single shared set of bars |
