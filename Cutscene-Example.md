@@ -21,9 +21,9 @@ It showcases nearly every part of the framework: letterbox, music pinning, camer
 |---|---|
 | `EyeOfCthulhuWake.cs` | `GlobalNPC` trigger + `EyeOfCthulhuWakeSystem` staging |
 | `EyeOfCthulhuWakeCutscene.cs` | The `Cutscene` subclass |
-| `EyeGoreParticle.cs` | Gore piece particle ([details](Cutscene-System-%7C-#eyegoreparticle)) |
-| `InkSparkParticle.cs` | Spark particle ([details](Cutscene-System-%7C-#inksparkparticle)) |
-| `GoreSilhouetteRenderer.cs` | Shader-fused silhouette ([details](Cutscene-System-%7C-Gore-and-Ink-VFX#silhouette-renderer)) |
+| `EyeGoreParticle.cs` | Gore piece particle ([details](Cutscene-#eyegoreparticle)) |
+| `InkSparkParticle.cs` | Spark particle ([details](Cutscene-#inksparkparticle)) |
+| `GoreSilhouetteRenderer.cs` | Shader-fused silhouette ([details](Cutscene-Gore-and-Ink-VFX#silhouette-renderer)) |
 
 ## End-to-end flow
 
@@ -127,7 +127,7 @@ Time → eased 0-1 progress inside a stage window; the `Max(..., 0.0001f)` guard
 - The `SeenEyeOfCthulhuWake` flag is world data and syncs.
 - The `!Main.dedServ` guards keep all of it off the server.
 
-> In the provided code `Arm` is called with a literal `firstKill: true`, and the inline comment suggests the intent was to read the "seen" flag before `OnKill` sets it. As written, the cutscene is not gated by `SeenEyeOfCthulhuWake` in these files. See [Known Issues](Known-Issues#the-eye-cutscene-plays-on-every-kill).
+> In the provided code `Arm` is called with a literal `firstKill: true`, and the inline comment suggests the intent was to read the "seen" flag before `OnKill` sets it. As written, the cutscene is not gated by `SeenEyeOfCthulhuWake` in these files. See [Known Issues](Cutscene-Known-Issues#the-eye-cutscene-plays-on-every-kill).
 
 ## Patterns worth copying
 
