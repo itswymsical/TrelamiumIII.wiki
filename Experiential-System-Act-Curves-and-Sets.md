@@ -1,5 +1,3 @@
-# Experiential System: Act Curves and Sets
-
 Back to [Experiential System](Experiential-System). Source: `Acts/ActSets.cs`.
 
 Two static helper classes keep act definitions short and consistent.
