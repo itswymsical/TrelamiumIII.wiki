@@ -1,5 +1,3 @@
-# Experiential System: Acts
-
 Back to [Experiential System](Experiential-System). Source: `Acts/Act.cs`, `ActRegistry.cs`, `DataActs.cs`, `ActUnits.cs`, `ActTrackerPlayer.cs`.
 
 An **Act** is a tracked, repeatable player action with a **ladder of tiers**. Each tier crossed pays Exp **once**. After 10 payouts (`ActPayoutTiers`) the act is **exhausted for good**. One event may feed several acts (for example a single-ore act and its ore-group act).
