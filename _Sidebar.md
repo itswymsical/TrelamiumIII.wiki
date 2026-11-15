@@ -1,3 +1,5 @@
+## Home Page
+- [Home](https://github.com/itswymsical/TrelamiumIII/wiki)
 ## Cutscenes
 
 **Guides**
