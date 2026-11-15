@@ -1,5 +1,3 @@
-# Experiential System: Behavior Notes
-
 Back to [Experiential System](Experiential-System).
 
 Observations made while documenting the source. Items marked **Verify** are worth confirming in-game.
