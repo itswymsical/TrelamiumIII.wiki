@@ -68,7 +68,7 @@ The second overload force-enables the letterbox, clamps `letterboxHeight` to `0.
 | `Cutscene.NoFallDamage` | `false` | Flag for your own fall-damage code to read. |
 | `Cutscene.IsPlayerVisible` | `true` | Flag for your own player-draw code to read. |
 
-> `NoFallDamage` and `IsPlayerVisible` are **only flags**. Nothing in this folder reads them. You must consume them in a `ModPlayer` (e.g. `ImmuneTo`/`PreHurt`, `HideDrawLayers`). See [Player Control](Player-Control#consuming-the-flags).
+> `NoFallDamage` and `IsPlayerVisible` are **only flags**. Nothing in this folder reads them. You must consume them in a `ModPlayer` (e.g. `ImmuneTo`/`PreHurt`, `HideDrawLayers`). See [Player Control](Cutscene-Player-Control#consuming-the-flags).
 
 ### Fade
 
@@ -161,7 +161,7 @@ flowchart TD
 
 ## Letterbox configuration
 
-If `EnableLetterbox` is true when `Start()` runs, the cutscene copies its letterbox properties to the static [`Letterbox`](Letterbox) and calls `Letterbox.Show()`. `End()` calls `Letterbox.Hide()`. During play, `Update` calls `Letterbox.Update()`.
+If `EnableLetterbox` is true when `Start()` runs, the cutscene copies its letterbox properties to the static [`Letterbox`](Cutscene-Letterbox) and calls `Letterbox.Show()`. `End()` calls `Letterbox.Hide()`. During play, `Update` calls `Letterbox.Update()`.
 
 ## Music
 
