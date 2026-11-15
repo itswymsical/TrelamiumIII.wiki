@@ -21,7 +21,7 @@ Copy-paste snippets. All assume you're inside a `Cutscene` subclass unless noted
 
 ## Staged timeline
 
-The pattern used by the [Eye of Cthulhu example](Cutscene-System-%7C-Example-Cutscene): constants mark when each stage **ends**, and a `Ramp` helper converts time to 0-1 progress.
+The pattern used by the [Example Cutscene](Cutscene-Example): constants mark when each stage **ends**, and a `Ramp` helper converts time to 0-1 progress.
 
 ```csharp
 private const float HOLD_END  = 1.5f;
@@ -175,7 +175,7 @@ public sealed class MyBossWake : GlobalNPC
 }
 ```
 
-For a delayed start (let gore settle first), copy the staging pattern from [`EyeOfCthulhuWakeSystem`](Example-Eye-of-Cthulhu-Wake#the-staging-system): arm a countdown on death and call `PlayCutscene` when it expires.
+For a delayed start (let gore settle first), copy the staging pattern from [`Example Cutscene`](Cutscene-Example#the-staging-system): arm a countdown on death and call `PlayCutscene` when it expires.
 
 ## Run a one-time-only cutscene
 
