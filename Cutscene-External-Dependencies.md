@@ -24,7 +24,7 @@ The cutscene folder references types that live **elsewhere in the TrelamiumIII m
 | `Assets.*` (generated asset catalogue) | Various | Music, SFX, shaders, textures (`Assets.Shaders.InkSilhouette`, `Assets.Textures.VFX.Bloom`, ...) |
 | `DownedBossSystem.SeenEyeOfCthulhuWake` | `EyeOfCthulhuWake` | Synced world flag |
 | `DryadArrivalSystem.OnEyeOfCthulhuKilled()` | `EyeOfCthulhuWake` | Unrelated follow-up hook |
-| `InkSilhouette` shader (`.fx`) | `GoreSilhouetteRenderer` | Parameters listed on the [VFX page](Gore-and-Ink-VFX#shader-parameters) |
+| `InkSilhouette` shader (`.fx`) | `GoreSilhouetteRenderer` | Parameters listed on the [VFX page](Cutscene-VFX#shader-parameters) |
 
 > The names `InikiField` and `ApathosField` appear as written in the source. `InikiField` may be a typo or a distinct class. Verify in your codebase.
 
