@@ -16,7 +16,7 @@ Welcome to the documentation for the **TrelamiumIII Cutscene System**, a self-co
 | Author a cutscene by subclassing one abstract class | [`Cutscene`](Cutscene-Base-Class) |
 | Play / stop cutscenes, hide HUD, draw cutscene overlay | [`CutsceneSystem`](Cutscene-System) |
 | Pan, move, path, lock and shake the camera | [`CameraSystem`](Camera-System) |
-| Eased zoom animation | [`ZoomHandler`](Zoom-Handler) |
+| Eased zoom animation | [`ZoomHandler`](Cutscene-Zoom-Handler) |
 | Animated cinematic black bars | [`Letterbox`](Letterbox) |
 | Lock player controls, hide player, disable fall damage | [`CutsceneInputPlayer`](Player-Control) |
 | Hold-to-skip with fade-out | [`Cutscene`](Cutscene-Base-Class#skipping) |
