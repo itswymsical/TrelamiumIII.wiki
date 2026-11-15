@@ -201,4 +201,4 @@ For `IsHardmodeContent` acts while `Main.hardMode` is on, the tier index used fo
 
 ## Debugging
 
-With `DeveloperConfig.DebugMode` on, each advance logs `[Act] id +N raw -> ...` lines showing banked partials and completed actions. Smash one pot to confirm the `EventsPerAction` divisor. See [[Event System: Debugging](https://claude.ai/chat/Event-System-Debugging)](Event-System-Debugging).
+With `DeveloperConfig.DebugMode` on, each advance logs `[Act] id +N raw -> ...` lines showing banked partials and completed actions. Smash one pot to confirm the `EventsPerAction` divisor. See [Event System: Debugging](Event-System-Debugging).
