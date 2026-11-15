@@ -1,5 +1,7 @@
 ## Home Page
 - [Home](https://github.com/itswymsical/TrelamiumIII/wiki)
+- [Custom DynamicSpriteFonts](Fonts)
+
 ## Cutscenes
 
 **Guides**
