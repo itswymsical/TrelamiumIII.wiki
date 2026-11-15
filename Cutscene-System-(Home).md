@@ -33,7 +33,7 @@ Welcome to the documentation for the **TrelamiumIII Cutscene System**, a self-co
 
 **Guides**
 - [Getting Started](Getting-Started)
-- [Architecture](Architecture)
+- [Architecture](Cutscene System | Architecture)
 - [Recipes](Recipes)
 
 **Reference**
