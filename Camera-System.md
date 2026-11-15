@@ -71,7 +71,7 @@ public static void DoPanAnimationOffset(int duration, Vector2 origin, Vector2 ta
 
 `DoPanAnimationOffset` is a simple `origin → target` interpolation over the full duration with `easePan` (default `Lerp`), independent of the player.
 
-> **Re-use caveat:** the pan's internal timer is only zeroed by `CameraSystem.Reset()`. Calling `DoPanAnimation` a second time without a `Reset()` will not restart the animation. See [Known Issues](Known-Issues#camera-pan-cannot-be-replayed-without-reset).
+> **Re-use caveat:** the pan's internal timer is only zeroed by `CameraSystem.Reset()`. Calling `DoPanAnimation` a second time without a `Reset()` will not restart the animation. See [Known Issues](Cutscene-Known-Issues#camera-pan-cannot-be-replayed-without-reset).
 
 ### Path
 
