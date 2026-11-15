@@ -17,24 +17,24 @@ Welcome to the documentation for the **TrelamiumIII Cutscene System**, a self-co
 | Play / stop cutscenes, hide HUD, draw cutscene overlay | [`CutsceneSystem`](Cutscene-System) |
 | Pan, move, path, lock and shake the camera | [`CameraSystem`](Camera-System) |
 | Eased zoom animation | [`ZoomHandler`](Cutscene-Zoom-Handler) |
-| Animated cinematic black bars | [`Letterbox`](Letterbox) |
-| Lock player controls, hide player, disable fall damage | [`CutsceneInputPlayer`](Player-Control) |
+| Animated cinematic black bars | [`Letterbox`](Cutscene-Letterbox) |
+| Lock player controls, hide player, disable fall damage | [`CutsceneInputPlayer`](Cutscene-Player-Control) |
 | Hold-to-skip with fade-out | [`Cutscene`](Cutscene-Base-Class#skipping) |
-| Reference implementation with custom VFX | [Eye of Cthulhu Wake](Example-Eye-of-Cthulhu-Wake) |
+| Reference implementation with custom VFX | [Eye of Cthulhu Wake](Cutscene-Example) |
 
 ## Where to start
 
-1. **[Getting Started](Getting-Started)**: dependencies, and your first cutscene in about 30 lines.
-2. **[Architecture](Architecture)**: how the pieces fit together and the frame lifecycle.
-3. **[Recipes](Recipes)**: copy-paste snippets for common cinematic tasks.
-4. **[Known Issues & Gotchas](Known-Issues)**: read this before shipping.
+1. **[Getting Started](Cutscene-Getting-Started)**: dependencies, and your first cutscene in about 30 lines.
+2. **[Architecture](Cutscene-Architecture)**: how the pieces fit together and the frame lifecycle.
+3. **[Recipes](Cutscene-Recipes)**: copy-paste snippets for common cinematic tasks.
+4. **[Known Issues & Gotchas](Cutscene-Known-Issues)**: read this before shipping.
 
 ## Page index
 
 **Guides**
-- [Getting Started](Cutscene-System-%7C-Getting-Started)
-- [Architecture](Cutscene-System-%7C-Architecture)
-- [Recipes](Cutscene-System-%7C-Recipes)
+- [Getting Started](Cutscene-Getting-Started)
+- [Architecture](Cutscene-Architecture)
+- [Recipes](Cutscene-Recipes)
 
 **Reference**
 - [Cutscene Base Class](Cutscene-Base-Class)
@@ -43,11 +43,11 @@ Welcome to the documentation for the **TrelamiumIII Cutscene System**, a self-co
 - [Zoom Handler](Cutscene-Zoom-Handler)
 - [Letterbox](Cutscene-Letterbox)
 - [Player Control](Cutscene-Player-Control)
-- [External Dependencies](Cutscene-System-%7C-External-Dependencies)
+- [External Dependencies](Cutscene-External-Dependencies)
 
 **Case study**
-- [Eye of Cthulhu Wake (example cutscene)](Cutscene-System-%7C-Example-Cutscene)
-- [Gore & Ink VFX](Cutscene-System-%7C-Gore-and-Ink-VFX)
+- [Eye of Cthulhu Wake (example cutscene)](Cutscene-Example)
+- [Gore & Ink VFX](Cutscene-VFX)
 
 **Support**
 - [Known Issues & Gotchas](Cutscene-Known-Issues)
