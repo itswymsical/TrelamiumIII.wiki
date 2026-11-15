@@ -1,8 +1,8 @@
 # Gore & Ink VFX
 
-Visual components of the [Eye of Cthulhu Wake](Example-Eye-of-Cthulhu-Wake). They are good references for building your own cutscene effects: custom particles driven by a cutscene, and a render-target pass composited with a shader.
+Visual components of the [Example Cutscene](Cutscene-Example). They are good references for building your own cutscene effects: custom particles driven by a cutscene, and a render-target pass composited with a shader.
 
-These files depend on the mod's particle framework, ink fields and asset catalogue; see [External Dependencies](External-Dependencies).
+These files depend on the mod's particle framework, ink fields and asset catalogue; see [External Dependencies](Cutscene-External-Dependencies).
 
 ## Contents
 - [GoreDrift enum](#goredrift-enum)
