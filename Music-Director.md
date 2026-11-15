@@ -263,6 +263,72 @@ Schedules a cue to start on the next `grid` boundary.
 | `Silence` | `0.0005` | Below this a fader counts as closed. |
 | `MaxFrame` | `0.25` s | Longest frame the transport accepts, so a load hitch cannot jump the bar count past the audio. |
 
+# Timing and the Beat Grid
+
+## The transport
+
+`transport` is the number of seconds of **music** elapsed since `Play`. Each frame:
+
+1. Measure wall-clock time since the last frame (`Stopwatch`).
+2. If the primary stem's track is **not** `IsPlaying`, add **0**. This is what stops pauses, unfocused windows and similar from advancing the music clock.
+3. Otherwise add `min(delta, 0.25)`. The cap stops a load hitch from throwing the bar count far ahead of the audio.
+
+Faders move on this same gated delta, so **crossfades freeze when the game pauses**.
+
+> The transport is driven by the wall clock, not by reading the audio position back. That is why accurate `Bpm`, `GridOffset` and `LoopSeconds` matter.
+
+## Grid time
+
+```
+gridTime = transport - GridOffset
+if LoopSeconds > 0:  gridTime = ((gridTime % LoopSeconds) + LoopSeconds) % LoopSeconds
+```
+
+Grid time `0` is **beat one**. `Beats = gridTime / SecondsPerBeat`; `Bars = Beats / BeatsPerBar`.
+
+Without `LoopSeconds`, grid time runs free and can be negative during the first `GridOffset` seconds.
+
+## Setting the three timing values
+
+| Value | How to find it |
+|---|---|
+| `Bpm` | From your DAW session. |
+| `GridOffset` | Silence/padding before beat one in the *decoded* file. MP3 exports always carry some head padding (encoder delay); sample-exact formats need `0`. |
+| `LoopSeconds` | Decoded length of the primary stem. Needed when the file length is **not a whole number of beats** (typical for MP3), so the grid restarts with the audio loop instead of drifting. Leave `0` for sample-exact formats. |
+
+## Why loops need `LoopSeconds`
+
+tModLoader loops music. An MP3 loop isn't a whole number of beats, so a raw-transport beat counter would drift further from the audio each repeat. Wrapping grid time to `LoopSeconds` re-synchronises the count every loop.
+
+## Boundary calculation (`NextBoundary`)
+
+For `grid != Immediate`:
+
+```
+step = SecondsPerBeat | SecondsPerBar/2 | SecondsPerBar | 2×SecondsPerBar | 4×SecondsPerBar
+now  = gridTime
+next = floor(now / step + 1) × step      // strictly after now
+if LoopSeconds > 0 and next > LoopSeconds: next = LoopSeconds   // loop point is a downbeat
+landsAt = transport + (next - now)
+```
+
+Key points:
+
+* The boundary is solved in **wrapped grid time**, then converted back to transport time.
+* If you fire exactly on a boundary you get the *next* one, not the current instant.
+* **The loop point is itself a downbeat.** If the next multiple would run off the end of the loop, the cue lands on the loop point instead. So `FourBars` can land sooner than four bars from "now" near the end of a loop.
+* A cue lands on the first frame where `transport >= landsAt`, so it can be up to **one frame late**.
+* `Immediate` returns the current transport, landing on the next update.
+
+## Using the clock for visuals
+
+```csharp
+float pulse = 1f - MusicDirector.BeatPhase;          // 1 on the beat, decays to 0
+float barSweep = MusicDirector.BarPhase;             // 0 to 1 across the bar
+```
+
+Both return `0` when nothing is playing.
+
 
 # Cues
 
@@ -392,6 +458,7 @@ MusicDirector.Fire("DeathFill", MusicGrid.Bar);
 ```
 
 See [Recipes](#Recipes).
+
 # Recipes
 
 All snippets are illustrative; slot variables and `MyBoss` are placeholders.
@@ -475,74 +542,6 @@ MusicDirector.Stop(0f);        // immediate
 ```csharp
 if (MusicDirector.IsPlaying && MusicDirector.Playing == "MyBoss") { ... }
 ```
-
-# Timing and the Beat Grid
-
-## The transport
-
-`transport` is the number of seconds of **music** elapsed since `Play`. Each frame:
-
-1. Measure wall-clock time since the last frame (`Stopwatch`).
-2. If the primary stem's track is **not** `IsPlaying`, add **0**. This is what stops pauses, unfocused windows and similar from advancing the music clock.
-3. Otherwise add `min(delta, 0.25)`. The cap stops a load hitch from throwing the bar count far ahead of the audio.
-
-Faders move on this same gated delta, so **crossfades freeze when the game pauses**.
-
-> The transport is driven by the wall clock, not by reading the audio position back. That is why accurate `Bpm`, `GridOffset` and `LoopSeconds` matter.
-
-## Grid time
-
-```
-gridTime = transport - GridOffset
-if LoopSeconds > 0:  gridTime = ((gridTime % LoopSeconds) + LoopSeconds) % LoopSeconds
-```
-
-Grid time `0` is **beat one**. `Beats = gridTime / SecondsPerBeat`; `Bars = Beats / BeatsPerBar`.
-
-Without `LoopSeconds`, grid time runs free and can be negative during the first `GridOffset` seconds.
-
-## Setting the three timing values
-
-| Value | How to find it |
-|---|---|
-| `Bpm` | From your DAW session. |
-| `GridOffset` | Silence/padding before beat one in the *decoded* file. MP3 exports always carry some head padding (encoder delay); sample-exact formats need `0`. |
-| `LoopSeconds` | Decoded length of the primary stem. Needed when the file length is **not a whole number of beats** (typical for MP3), so the grid restarts with the audio loop instead of drifting. Leave `0` for sample-exact formats. |
-
-## Why loops need `LoopSeconds`
-
-tModLoader loops music. An MP3 loop isn't a whole number of beats, so a raw-transport beat counter would drift further from the audio each repeat. Wrapping grid time to `LoopSeconds` re-synchronises the count every loop.
-
-## Boundary calculation (`NextBoundary`)
-
-For `grid != Immediate`:
-
-```
-step = SecondsPerBeat | SecondsPerBar/2 | SecondsPerBar | 2×SecondsPerBar | 4×SecondsPerBar
-now  = gridTime
-next = floor(now / step + 1) × step      // strictly after now
-if LoopSeconds > 0 and next > LoopSeconds: next = LoopSeconds   // loop point is a downbeat
-landsAt = transport + (next - now)
-```
-
-Key points:
-
-* The boundary is solved in **wrapped grid time**, then converted back to transport time.
-* If you fire exactly on a boundary you get the *next* one, not the current instant.
-* **The loop point is itself a downbeat.** If the next multiple would run off the end of the loop, the cue lands on the loop point instead. So `FourBars` can land sooner than four bars from "now" near the end of a loop.
-* A cue lands on the first frame where `transport >= landsAt`, so it can be up to **one frame late**.
-* `Immediate` returns the current transport, landing on the next update.
-
-## Using the clock for visuals
-
-```csharp
-float pulse = 1f - MusicDirector.BeatPhase;          // 1 on the beat, decays to 0
-float barSweep = MusicDirector.BarPhase;             // 0 to 1 across the bar
-```
-
-Both return `0` when nothing is playing.
-
-
 
 # Troubleshooting and Caveats
 
