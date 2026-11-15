@@ -1,5 +1,3 @@
-# Player Control
-
 Cutscenes usually need to take the player out of the loop. The system provides three global flags and a `ModPlayer` that enforces one of them.
 
 | Flag | Enforced by the framework? | Set with |
