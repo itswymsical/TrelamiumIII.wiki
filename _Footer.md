@@ -1,7 +1,5 @@
-Welcome to the Trelamium III wiki! 
----
 This section of the repository is meant to document each system implemented in Trelamium with comprehensive explanation on how they function, their utility, limitations, and known Issues.
-
+---
 
 ### Confused where to Start?
 ---
