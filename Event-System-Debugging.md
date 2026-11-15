@@ -1,7 +1,6 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Event System: Debugging and Logging</h1>
-<p>Back to <a href="https://claude.ai/chat/Event-System">Event System</a>. Source: <code>EventLog.cs</code>.</p>
 <h2>Enabling</h2>
 <p>Set <strong><code>DeveloperConfig.DebugMode</code></strong> to true. With it off, tracing costs effectively nothing.</p>
 <pre><code class="language-csharp">public static bool Enabled =&gt; DeveloperConfig.Instance is { DebugMode: true };
@@ -25,12 +24,12 @@ EventLog.TileName(int?), NpcName(int?), ItemName(int?) | Name(id) strings for va
 <h2>Other tracing</h2>
 <p>Other systems reuse <code>EventLog.Trace</code>:</p>
 <ul>
-<li><strong>Acts:</strong> <code>[Act] ...</code> lines show each act advancing, raw events banked toward a whole action, and tile footprints. See <a href="https://claude.ai/chat/Experiential-System-Acts">Acts</a>.</li>
+<li><strong>Acts:</strong> <code>[Act] ...</code> lines show each act advancing, raw events banked toward a whole action, and tile footprints.</li>
 </ul></body></html><!--EndFragment-->
 </body>
 </html># Event System: Debugging and Logging
 
-Back to [[Event System](https://claude.ai/chat/Event-System)](Event-System). Source: `EventLog.cs`.
+Back to [Event System](Event-System). Source: `EventLog.cs`.
 
 ## Enabling
 
