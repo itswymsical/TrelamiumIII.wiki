@@ -1,6 +1,6 @@
 > **Scope:** how game events reach jobs and tasks: the dispatch path, ordering guarantees, the three channels of progress, and the points where the jobs layer calls into the event system.
-> **Not covered here:** how `GameEvent`s are raised or defined. Those types live in `TrelamiumIII.Core.Events` and were not part of the supplied source, so this page lists only the members the Jobs code uses. Experience-side reactions to progress are on [Job Experience](Job-Experience).
-> **Source:** `JobPlayer.cs`, `Job.cs`, `Job.Task.cs`, `Jobs.Silvian.cs`
+> See how [`GameEvent`s](Event-System-GameEvent-Reference) are raised here. Experience-side reactions to progress are on [Job Experience](Job-Experience).
+> **Sources:** `JobPlayer.cs`, `Job.cs`, `Job.Task.cs`, `Jobs.Silvian.cs`[`Event System`](Event-System)
 
 ## The event contract used by jobs
 
