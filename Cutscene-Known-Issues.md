@@ -64,7 +64,7 @@ The blur call is probably intentional (it refreshes a 10-tick effect), but the s
 
 ## End() only restores input
 
-`Cutscene.End()` calls `ControlsON()` and hides the letterbox. It does **not** touch `IsPlayerVisible`, `NoFallDamage`, camera lock, shake, zoom, music (beyond releasing the pinned slot), or any custom state. Always clean up in `OnCutsceneEnd`; it also runs when the player skips. See the [cleanup checklist](Player-Control#cleanup-checklist).
+`Cutscene.End()` calls `ControlsON()` and hides the letterbox. It does **not** touch `IsPlayerVisible`, `NoFallDamage`, camera lock, shake, zoom, music (beyond releasing the pinned slot), or any custom state. Always clean up in `OnCutsceneEnd`; it also runs when the player skips. See the [cleanup checklist](Cutscene-Player-Control#cleanup-checklist).
 
 ## Camera path ends with a cut
 
@@ -90,7 +90,7 @@ Don't call opposing fade helpers in the same frame.
 
 ## Flags that nothing enforces
 
-`Cutscene.NoFallDamage` and `Cutscene.IsPlayerVisible` are only flags in this codebase. If they appear to do nothing, you haven't wired them into a `ModPlayer`. See [Consuming the flags](Player-Control#consuming-the-flags). Also, `IsUIHidden` is set but never read.
+`Cutscene.NoFallDamage` and `Cutscene.IsPlayerVisible` are only flags in this codebase. If they appear to do nothing, you haven't wired them into a `ModPlayer`. See [Consuming the flags](Cutscene-Player-Control#consuming-the-flags). Also, `IsUIHidden` is set but never read.
 
 ## Two HUD hide lists
 
