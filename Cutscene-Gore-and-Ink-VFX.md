@@ -125,7 +125,7 @@ flowchart LR
 ### Details worth noting
 
 - **Smear follows the vortex, not the pieces** (`pull = InkVortex.Fade`), so the silhouette doesn't tear toward a hole that hasn't opened yet.
-- **World-locked wobble**: `uWorldOffset = Main.screenPosition / screenHeight` makes the noise boil in place while the camera pans, and `uZoom = Main.GameViewMatrix.Zoom` cancels the zoom the field has baked in. The [`ZoomHandler`](Zoom-Handler#frame-order-and-why-primeframezoom-exists) priming keeps this stable.
+- **World-locked wobble**: `uWorldOffset = Main.screenPosition / screenHeight` makes the noise boil in place while the camera pans, and `uZoom = Main.GameViewMatrix.Zoom` cancels the zoom the field has baked in. The [`ZoomHandler`](Cutscene-Zoom-Handler#frame-order-and-why-primeframezoom-exists) priming keeps this stable.
 - **Focus in UV space**: `FocusUv()` transforms the vortex centre through `GameViewMatrix.TransformationMatrix` and divides by screen size.
 - **Null-conditional parameter sets** (`effect.Parameters["x"]?.SetValue`): the shader compiler strips uniforms a pass doesn't reference, so missing parameters must not throw.
 - Palette: a shade darker than the ink layer so pieces read as *denser* than the gas around them.
