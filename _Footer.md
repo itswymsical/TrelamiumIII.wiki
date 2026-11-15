@@ -8,8 +8,6 @@
 * [Trelamium Font System](Trelamium-Fonts)
 * [World NPC API](World-NPC-API)
 
----
-
 ## More In-Depth Articles
 
 * [VFX Lab API](VFX-Lab-API)
