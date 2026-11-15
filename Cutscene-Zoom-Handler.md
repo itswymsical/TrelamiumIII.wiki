@@ -1,5 +1,3 @@
-# Zoom Handler
-
 `public class ZoomHandler : ModSystem`
 Namespace: `TrelamiumIII.Core.Graphics.Cinematics.Camera`
 
@@ -56,11 +54,11 @@ sequenceDiagram
 
 Vanilla writes the frame's zoom only **after** `Main.CheckMonoliths`. Any render target built in that method (fields, residue canvases, shockwaves) would therefore use *last* frame's zoom and then be composited with *this* frame's, which causes visible jitter while zoom is easing. `PrimeFrameZoom` hooks `On_Main.DoDraw_UpdateCameraPosition` to apply this frame's zoom early, and `ModifyTransformMatrix` re-applies the same value so later code sees no difference. It also touches `TransformationMatrix` immediately, because a dirtied matrix rebuilds against whatever viewport is bound when next read.
 
-If you build your own screen-space render targets in `CheckMonoliths` (as the [Gore & Ink VFX](Gore-and-Ink-VFX) do), this is why they stay stable during zooms.
+If you build your own screen-space render targets in `CheckMonoliths` (as the [Gore & Ink VFX](Cutscene-Gore-and-Ink-VFX) do), this is why they stay stable during zooms.
 
 ## Notes
 
 - The hook is only registered when `!Main.dedServ`.
 - `TickZoom()` runs in `PostUpdateEverything`, so timers are in **ticks**.
 - `ExtraZoomTarget`'s setter (used internally) captures the current zoom as the animation start and resets the timer.
-- Zoom also affects the [`GoreSilhouetteRenderer`](Gore-and-Ink-VFX#silhouette-renderer): it reads `Main.GameViewMatrix.Zoom` to keep its world-locked wobble correct.
+- Zoom also affects the [`GoreSilhouetteRenderer`](Cutscene-Gore-and-Ink-VFX#silhouette-renderer): it reads `Main.GameViewMatrix.Zoom` to keep its world-locked wobble correct.
