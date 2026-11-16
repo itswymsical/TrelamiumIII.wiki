@@ -51,19 +51,14 @@
 * [Experiential System Overview](Experiential-System)
 * [Exp and Thresholds](Experiential-System-Exp-and-Thresholds)
 * [Earning Exp](Experiential-System-Earning-Exp)
-
 * [Combat and Menace](Experiential-System-Combat-and-Menace)
 * [Combat Ledger](Experiential-System-Combat-Ledger)
-
 * [Acts](Experiential-System-Acts)
 * [Act Curves and Sets](Experiential-System-Act-Curves-and-Sets)
-
 * [Skills](Experiential-System-Skills)
 * [Saving and Multiplayer](Experiential-System-Saving-and-Multiplayer)
-
 * [Feedback Effects](Experiential-System-Feedback-Effects)
 * [Tuning Reference](Experiential-System-Tuning-Reference)
-
 * [Extending](Experiential-System-Extending)
 * [Behavior Notes](Experiential-System-Behavior-Notes)
 
