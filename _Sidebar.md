@@ -1,7 +1,7 @@
 ## Home & General
 * [Home Page](https://github.com/itswymsical/TrelamiumIII/wiki)
 * [Custom Fonts](Fonts)
-* [World NPCs](World-NPC-API)
+* [World NPCs](World-NPC-Overview)
 * [Music Director API](Music-Director)
 * [Dialogue System Guide](Dialogue-System)
 
