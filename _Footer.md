@@ -6,7 +6,7 @@
 * [Event System Raisers](Event-System-Raisers)
 * [Cutscene System (Getting Started)](Cutscene-Getting-Started)
 * [Custom Font System](Fonts)
-* [World NPCs](World-NPC-API)
+* [World NPCs](World-NPC-Overview)
 * [Custom DynamicSpriteFonts](Fonts)
 ## More In-Depth Articles
 * [Music Director API](Music-Director)
