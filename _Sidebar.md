@@ -1,8 +1,9 @@
-## Home Page
-- [Home](https://github.com/itswymsical/TrelamiumIII/wiki)
-- [Custom DynamicSpriteFonts](Fonts)
-- [World NPCs](World-NPC-API)
-- [Music Director API](Music-Director)
+## Home & General
+* [Home Page](https://github.com/itswymsical/TrelamiumIII/wiki)
+* [Custom Fonts](Fonts)
+* [World NPCs](World-NPC-API)
+* [Music Director API](Music-Director)
+* [Dialogue System Guide](Dialogue-System)
 
 ## Cutscenes
 
@@ -48,14 +49,22 @@
 * [Behavior Notes](Event-System-Behavior-Notes)
 
 ## Experiential System
+
+**General Overview**
 * [Experiential System Overview](Experiential-System)
 * [Exp and Thresholds](Experiential-System-Exp-and-Thresholds)
 * [Earning Exp](Experiential-System-Earning-Exp)
+
+**Combat**
 * [Combat and Menace](Experiential-System-Combat-and-Menace)
 * [Combat Ledger](Experiential-System-Combat-Ledger)
+
+**Core Mechanics**
 * [Acts](Experiential-System-Acts)
 * [Act Curves and Sets](Experiential-System-Act-Curves-and-Sets)
 * [Skills](Experiential-System-Skills)
+
+**Debugging, Net-code, and Extending Classes**
 * [Saving and Multiplayer](Experiential-System-Saving-and-Multiplayer)
 * [Feedback Effects](Experiential-System-Feedback-Effects)
 * [Tuning Reference](Experiential-System-Tuning-Reference)
