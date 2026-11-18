@@ -7,7 +7,7 @@ This section of the repository documents each system implemented in Trelamium wi
 * [Event System Raisers](Event-System-Raisers)
 * [Cutscene System (Getting Started)](Cutscene-Getting-Started)
 * [Custom Font System](Fonts)
-* [World NPCs](World-NPC-API)
+* [World NPCs](World-NPC-Overview)
 
 ## More In-Depth Articles
 
