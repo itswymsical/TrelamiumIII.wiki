@@ -6,6 +6,10 @@
 * [Dialogue System Guide](Dialogue-System)
 * [Fields System Guide](Fields-Overview)
 
+## Gas System (Under construction)
+* [Fields System Guide](Fields-Overview)
+* [Gas System Guide](Gas-Overview)
+
 ## Cutscenes
 
 **Guides**
