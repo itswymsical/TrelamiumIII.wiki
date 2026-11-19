@@ -1,4 +1,4 @@
-**Fields** is Trelamium III's shared system for soft, merging, blobby visuals: gas clouds, spore mist, liquids, flames, frost. Many small circular **nodes** are simulated as drifting particles, then drawn together so that nearby nodes fuse into a single organic silhouette (the classic *metaball* effect).
+**Fields** are Trelamium III's shared system for soft body blobs visuals used in the entirety of the [Gas System](Gas-Overview), liquid VFX, and other Misc. Many small circular **nodes** are simulated as drifting particles, then drawn together so that nearby nodes fuse into a single organic silhouette (the classic *metaball* effect).
 
 This page is the core guide and covers most of what you need to use or extend the system. The other Fields pages go deeper on specific areas:
 
