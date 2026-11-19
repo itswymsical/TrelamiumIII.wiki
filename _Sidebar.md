@@ -4,11 +4,13 @@
 * [World NPCs](World-NPC-Overview)
 * [Music Director API](Music-Director)
 * [Dialogue System Guide](Dialogue-System)
-* [Fields System Guide](Fields-Overview)
 
-## Gas System (Under construction)
-* [Fields System Guide](Fields-Overview)
-* [Gas System Guide](Gas-Overview)
+## Gas & Fields (Under construction)
+* [Fields Overview](Fields-Overview)
+* [Gas Overview](Gas-Overview)
+* [Rendering Pipeline](Fields-Rendering-Pipeline)
+* [Creating a Field/Gas Field](Fields-Layer-Authoring)
+* [References](Fields-Reference)
 
 ## Cutscenes
 
