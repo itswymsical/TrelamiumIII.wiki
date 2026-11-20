@@ -5,13 +5,17 @@
 * [Music Director API](Music-Director)
 * [Dialogue System Guide](Dialogue-System)
 
-## Gas & Fields (Under construction)
+## Gas & Fields
+### Fields
 * [Fields Overview](Fields-Overview)
-* [Gas Overview](Gas-Overview)
-* [Rendering Pipeline](Fields-Rendering-Pipeline)
-* [Creating a Field/Gas Field](Fields-Layer-Authoring)
-* [References](Fields-Reference)
+* [Fields Rendering Pipeline](Fields-Rendering-Pipeline)
+* [Creating a Field Layer](Fields-Layer-Authoring)
+* [Field References](Fields-Reference)
 
+### Gas
+* [Gas Overview](Gas-Overview)
+* [Gas Emitters](Gas-Emitters-and-Bursts)
+* [Gas Reference](Gas-Reference)
 ## Cutscenes
 
 **Guides**
