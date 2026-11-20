@@ -96,3 +96,9 @@
 * [Jobber Requests](Jobber-Requests)
 * [Silvian Jobs](Silvian-Jobs)
 * [Authoring Jobs](Authoring-Jobs)
+
+## Custom Rarities
+* [Rarity Flairs & Authoring](Rarities-Flair-Authoring)
+* [Rarity Flair Fields (VFX)](Rarities-Flair-Fields)
+* [Rarity Rendering Pipeline](Rarities-Rendering-Pipeline)
+* [Rarity Reference](Rarities-Reference)    
