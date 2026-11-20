@@ -263,7 +263,7 @@ for each cell with Coverage >= TileFieldThreshold:
 - **Owner = the single largest contributor**, not a majority or average. Ownership can't be blended: a tile is either safe for a player to stand on or not, and "whose puddle is this" means whoever put the bulk there.
 - **Line of sight.** Coverage is a radial falloff and knows nothing about walls, so a node pooled against one face of a block would otherwise deposit into everything within its radius on the far side. Only tiles the gas could reach may be changed.
 - **Enclosed nodes are skipped.** A node inside geometry is on its way back out and drawn by nothing; letting it deposit would convert a sphere of tiles around a point the player can't see anything at.
-- **It approximates the renderer's field**, it is not the same number (the shader samples a texture and squares the sum afterwards). Tune `TileFieldThreshold` against this, not against the shader.
+- **It approximates the renderer's field**, it is not the same number: the shader's density is `(coverage × FieldGain)²` ([Fields-Rendering-Pipeline §9](Fields-Rendering-Pipeline#9-shader-contracts)), which the squared falloff here mimics. Tune `TileFieldThreshold` against this accumulation, not against the shader's `Threshold`.
 - **Hooks fire repeatedly** (every pass while the tile stays over threshold). Make them accumulate or be idempotent.
 
 ## 9. ChemicalGasField
