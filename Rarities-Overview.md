@@ -6,9 +6,9 @@ This page is the core guide and covers most of what you need to use the system. 
 | --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
 | **Rarities-Overview** (this page)                                                                   | understand the whole system, declare a rarity, restyle a tier or a single item                 |
 | [Rarities-Flair-Authoring](https://github.com/itswymsical/TrelamiumIII/wiki/Rarities-Flair-Authoring)       | write your own flair, pick a built-in one, copy a recipe                                       |
-| [Rarities-Flair-Fields](https://github.com/itswymsical/TrelamiumIII/wiki/Rarities-Flair-Fields)             | put gas, metaballs or particles on a name, slot or dropped item, and see how that ties into [Fields](https://github.com/itswymsical/TrelamiumIII/wiki/Fields-Overview) |
-| [Rarities-Rendering-Pipeline](https://github.com/itswymsical/TrelamiumIII/wiki/Rarities-Rendering-Pipeline) | understand draw order, batch handling, glyph layout, text painting and sprite shader binding   |
-| [Rarities-Reference](https://github.com/itswymsical/TrelamiumIII/wiki/Rarities-Reference)                   | look up an API, a default or a shader parameter; troubleshoot; read the known quirks           |
+| [Rarities Flair Fields](Rarities-Flair-Fields)             | put gas, metaballs or particles on a name, slot or dropped item, and see how that ties into [Fields](Fields-Overview) |
+| [Rarities Rendering Pipeline](Rarities-Rendering-Pipeline) | understand draw order, batch handling, glyph layout, text painting and sprite shader binding   |
+| [Rarities Reference](Rarities-Reference)                   | look up an API, a default or a shader parameter; troubleshoot; read the known quirks           |
 
 > [!NOTE]
 > Namespaces: `TrelamiumIII.Core.Rarities` (styles, flair base class, renderer), `TrelamiumIII.Core.Rarities.Flairs` (the built-in flairs), `TrelamiumIII.Core.Rarities.Fields` (flair fields), and `TrelamiumIII.Core.Rarities.Text` (glyph layout, text painting). Rarities also leans on `TrelamiumIII.Core.Graphics` (`SpriteBatchState`) and, for gas, on the [Fields](https://github.com/itswymsical/TrelamiumIII/wiki/Fields-Overview) system in `TrelamiumIII.Core.Graphics.Fields`.
