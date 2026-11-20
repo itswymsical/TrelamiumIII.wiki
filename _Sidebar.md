@@ -98,6 +98,8 @@
 * [Authoring Jobs](Authoring-Jobs)
 
 ## Custom Rarities
+* [Rarity Overview](Rarities-Overview)
+
 * [Rarity Flairs & Authoring](Rarities-Flair-Authoring)
 * [Rarity Flair Fields (VFX)](Rarities-Flair-Fields)
 * [Rarity Rendering Pipeline](Rarities-Rendering-Pipeline)
