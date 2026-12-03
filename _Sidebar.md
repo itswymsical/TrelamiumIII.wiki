@@ -4,6 +4,7 @@
 * [World NPCs](World-NPC-Overview)
 * [Music Director API](Music-Director)
 * [Dialogue System Guide](Dialogue-System)
+* [Alchemy System Guide (Intermediate)](Alchemy-System)
 
 ## Gas & Fields
 ### Fields
