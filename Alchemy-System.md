@@ -133,7 +133,3 @@ The custom liquid implementation is separately documented in [Liquid Overview](L
 | `SolutionInfusion.cs` | Per-instance bottled-solvent infusion and optional visuals |
 | `ChemistryRecipeSystem.cs` and `ChemistryRecipeSystem.CrossMod.cs` | Built-in and cross-mod recipe registration |
 | `Brewing/` | Brew payloads, modifiers, player runtime and effect behaviours |
-
-## Source scope
-
-These pages are based on the `Alchemy.zip` source supplied for this documentation pass. That archive contains the core alchemy and brewing files listed above; it does not contain every item definition, station UI class, Almanac UI renderer, or the separate liquid implementation. Where those pieces are absent, this wiki describes the contracts exposed by the supplied code rather than speculating about omitted implementation details.
